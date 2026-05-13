@@ -1,0 +1,1331 @@
+
+/* For 768px screen size*/
+@media (min-width: 768px) {
+
+    /* Header Begins */
+    .header {
+        padding: 11px 0;
+    }
+
+    .header-container-logo a {
+        gap: 10px;
+    }
+
+    .header-container-logo img {
+        width: 25px;
+    }
+
+    .header-container-logo p {
+        font-size: 18px;
+    }
+
+    .header-container-nav-items {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .header-container-nav-items li {
+        font-size: 16px;
+    }
+
+    .header-container-nav-items a {
+        color: #14171f;
+    }
+
+    .header-container-bars {
+        display: none;
+    }
+    /* Header Ends */
+
+
+    /* Hero Section Begins */
+    .hero {
+        padding: 130px 0;
+    }
+
+    .hero-heading {
+        font-size: 40px;
+        margin: 0;
+        margin-left: 37px;
+        width: 300px;
+        font-weight: 580;
+    }
+
+    .hero-content {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        border-radius: 2px 2px;
+        max-width: 260px;
+        padding: 10px 10px 0px 10px;
+    }
+
+    .hero-content-heading {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content-text {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content-buttons button {
+        padding: 4px 38px;
+    }
+    /* Hero Section Ends */
+
+
+    /* Reputation Section Begins */
+    .reputation {
+        margin-bottom: 60px;
+    }
+
+    .reputation-heading {
+        font-size: 28px;
+    }
+
+    .reputation-container {
+        margin-top: 40px;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .reputation-container-item {
+        padding: 10px 10px 25px 10px;
+        max-width: 242px;
+    }
+
+    .reputation-container-item-img {
+        width: 30px;
+    }
+    /* Reputation Section Ends */
+
+
+    /* About Us Section Begins */
+    .about {
+        margin-bottom: 60px;
+        position: relative;
+    }
+
+    .about-container {
+        display: flex;
+    }
+
+    .about img {
+       width: 470px;
+    }
+
+    .about-content {
+        width: 284px; 
+        position: absolute; 
+        left: 420px;
+        top: 27px;  
+    }
+
+    .about-content-heading {
+        font-size: 25px;
+    }
+    /* About Us Section Ends */
+
+
+    /* Services Section Begins */
+    .service {
+        margin-bottom: 80px;
+    }
+
+    .service-heading {
+        font-size: 28px;
+    }
+
+    .service-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+    /* Services Section Ends */
+
+
+    /* Experience Section Begins */
+    .experience {
+        margin-bottom: 0px;
+    }
+
+    .experience-container {
+        width: 100%;
+        flex-direction: row-reverse;
+        gap: 200px;
+    }
+
+    .experience-achievement {
+        flex-direction: column;
+    }
+
+    .experience-achievement-item:nth-child(1) {
+        width: 240px;
+        position: relative;
+        top: 50px;
+        left: 150px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(2) {
+        width: 260px;
+        position: relative;
+        left: 0;
+    }
+
+    .experience-achievement-item:nth-child(3) {
+        width: 230px;
+        position: relative;
+        left: 150px;
+        bottom: 40px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(4) {
+        width: 250px;
+        position: relative;
+        left: 30px;
+        bottom: 100px;
+    }
+
+    .experience-achievement-img {
+        display: block;
+    }
+
+    .experience-achievement-img-handshake {
+        width: 59px;
+        position: absolute;
+        left: 188px;
+        bottom: 74px;
+    }
+
+    .experience-achievement-img-paper {
+        width: 59px;
+        position: absolute;
+        bottom: 90px;
+        right: 225px;
+    }
+
+    .experience-achievement-img-trophy {
+        width: 59px;
+        position: absolute;
+        left: 180px;
+        bottom: 74px;
+    }
+
+    .experience-achievement-img-maze {
+        width: 59px;
+        position: absolute;
+        left: 230px;
+        top: 90px;
+    }
+
+    .experience-achievement-item-heading {
+        font-size: 34px;
+    }
+
+    .experience-achievement-item-bar {
+        width: 18px;
+        height: 4px;
+    }
+
+    .experience-achievement-item-text {
+        font-size: 18px;
+    }
+
+    .experience-content {
+        padding: 16px;
+    }
+
+    .experience-content-heading {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .experience-content-text {
+        font-size: 14px;
+        margin-bottom: 28px;
+        width: 208px;
+    }
+    /* Experience Section Ends */
+
+
+    /* Consultation Section Begins  */
+    .consultation {
+        margin-bottom: 60px;
+        padding: 30px 0;
+    }
+
+    .consultation-heading {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .consultation-text {
+        font-size: 16px;
+    }
+
+    .consultation-button {
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+    /* Consultation Section Ends  */
+
+
+    /* Project Section Begins */
+    .project {
+        margin-bottom: 80px;
+    }
+
+    .project-heading {
+        font-size: 28px;
+        text-align: left;
+        padding-left: 40px;
+    }
+
+    .project-container {
+        display: flex;
+        gap: 20px;
+    }
+
+    .project-container-menu {
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+        gap: 12px;
+    }
+
+    .project-container-menu-item-heading {
+        font-size: 16px;
+    }
+   
+    .project-container-card {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 0;
+    }
+
+    .project-container-card-item {
+        width: 271.8px;
+    }
+
+    .project-container-card-item-img {
+        width: 271.8px;
+    }
+
+    .project-container-card-buttons {
+        gap: 15px;
+    }
+
+    .project-container-card-buttons button {
+        padding: 11px 81px;
+    }
+    /* Project Section Ends */
+
+
+    /* Form Section Begins */
+    .form {
+        margin-bottom: 80px;
+    }
+
+    .form-heading {
+        font-size: 28px;
+    }
+
+    .form-text {
+        font-size: 16px;
+        padding: 0px 153px;
+    }
+
+    .form-box {
+        width: 80%;
+    }
+
+    .form-box-details {
+        gap: 18px;
+    }
+
+    .form-box-details-name {
+        padding: 7px 6px;
+        font-size: 13px;
+    }
+
+    .form-box-details-email {
+        padding: 7px 6px;
+        font-size: 13px;
+    }
+
+    .form-box-details-reason {
+        padding: 7px 6px;
+        font-size: 13px;
+    }
+
+    .form-box-details-phone {
+        padding: 7px 6px;
+        font-size: 13px;
+    }
+
+    .form-box-details-text {
+        padding: 7px 6px;
+        font-size: 13px;
+    }
+
+    .form-box-indicator {
+        font-size: 13px;
+    }
+
+    .form-submit-btn {
+        padding: 10px 11px;
+        width: 35%;
+        font-size: 14px;
+    }
+    /* Form Section Ends */
+
+
+    /* Footer Section Begins */
+    .footer-container {
+        flex-direction: row;
+        gap: 103px;
+        padding-bottom: 42px;
+    }
+
+    .footer-container-details p span {
+        font-size: 14px;
+    }
+
+    .footer-container-details p {
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    .footer-container-details-logo a {
+        gap: 10px;
+    }
+
+    .footer-container-details-logo img {
+        width: 25px;
+    }
+
+    .footer-container-details-logo  p {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .footer-container-socials-newsletter {
+        margin-bottom: 23px;
+    }
+
+    .footer-container-socials-newsletter p {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .footer-container-socials-newsletter input {
+        padding: 8px 5px;
+    }
+
+    .footer-container-socials-newsletter input::placeholder {
+        font-size: 12px;
+    }
+
+    .footer-container-socials-newsletter button {
+        padding: 9px 8px;
+        font-size: 12px;
+    }
+
+    .footer-container-socials-icons p {
+        font-size: 14px;
+        margin-bottom: 13px;
+    }
+
+    .footer-container-socials-icons img {
+        width: 25px;
+        margin-right: 5px;
+    }
+
+    .footer-copyright {
+        padding: 18px 0;
+    }
+
+    .footer-copyright-container p {
+        font-size: 14px;
+    }
+    /* Footer Section Ends */
+}
+
+
+/* For 1024px screen size*/
+@media (min-width: 1024px) {
+
+    /* Header Begins */
+    .header-container-logo a {
+        gap: 14px;
+    }
+
+    .header-container-logo p {
+        font-size: 24px;
+    }
+
+    .header-container-logo img {
+        width: 30px;
+    }
+
+    .header-container-nav-items {
+        gap: 40px;
+    }
+
+    .header-container-nav-items li {
+        font-size: 18px;
+    }
+    /* Header Ends */
+
+
+    /* Hero Section Begins */
+    .hero {
+        padding: 217px 0;
+        margin-bottom: 45px;
+    }
+
+    .hero-heading {
+        font-size: 55px;
+        width: 410px;
+        margin-left: 50px;
+    }
+
+    .hero-content {
+        max-width: 340px;
+        padding: 20px 10px 0px 10px;
+    }
+
+    .hero-content-heading {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content-text {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content-buttons button {
+        padding: 12px 58px;
+    }
+    /* Hero Section Ends */
+
+
+    /* Reputation Section Begins */
+    .reputation {
+        margin-bottom: 100px;
+    }
+
+    .reputation-heading {
+        font-size: 33px;
+    }
+
+    .reputation-container {
+        margin-top: 45px;
+        gap: 30px;
+    }
+
+    .reputation-container-item {
+        max-width: 292px;
+        padding: 20px 20px 40px 20px;
+    }
+
+    .reputation-container-item-img {
+       width: 40px;
+    }
+
+    .reputation-container-item-heading {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .reputation-container-item-text {
+        font-size: 16px;
+    }
+    /* Reputation Section Ends */
+
+
+    /* About Us Section Begins */
+    .about {
+        margin-bottom: 100px;
+    }
+
+    .about img {
+      width: 642px;
+    }
+
+    .about-content {
+        width: 378px;
+        padding: 17px;
+        left: 580px;
+        top: 38px;
+    }
+
+    .about-content-heading {
+        font-size: 33px;
+        margin-bottom: 20px;
+    }
+
+    .about-content-text {
+        margin-bottom: 20px;
+        font-size: 18px;
+    }
+
+    .about-content-button {
+        margin-top: 38px;
+        font-size: 18px;
+        padding: 12px 20px;
+        font-weight: 600;
+    }
+    /* About Us Section Ends */
+
+
+    /* Services Section Begins */
+    .service {
+        margin-bottom: 100px;
+    }
+
+    .service-heading {
+        font-size: 33px;
+    }
+
+    .service-container-item {
+        width: 271px;
+        padding: 36px 20px;
+    }
+
+    .service-container-item-img {
+        width: 40px;
+    }
+
+    .service-container-item-bar {
+        width: 60px;
+    }
+
+    .service-container-item-heading {
+        font-size: 20px;
+    }
+    /* Services Section Ends */
+
+
+    /* Experience Section Begins */
+    .experience {
+        margin-bottom: 0px;
+    }
+
+    .experience-container {
+        gap: 185px;
+    }
+
+    .experience-achievement-item:nth-child(1) {
+        width: 280px;
+        position: relative;
+        top: 50px;
+        left: 150px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(2) {
+        width: 361px;
+        position: relative;
+        left: 0;
+    }
+
+    .experience-achievement-item:nth-child(3) {
+        width: 276px;
+        position: relative;
+        left: 150px;
+        bottom: 40px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(4) {
+        width: 333px;
+        position: relative;
+        left: 30px;
+        bottom: 100px;
+    }
+
+    .experience-achievement-img-handshake {
+        width: 97px;
+        position: absolute;
+        left: 211px;
+        bottom: 77px;
+    }
+
+    .experience-achievement-img-paper {
+        width: 79px;
+        position: absolute;
+        bottom: 125px;
+        right: 325px;
+    }
+
+    .experience-achievement-img-trophy {
+        width: 93px;
+        position: absolute;
+        left: 204px;
+        bottom: 77px;
+    }
+
+    .experience-achievement-img-maze {
+        width: 84px;
+        position: absolute;
+        left: 314px;
+        top: 113px;
+    }
+
+    .experience-achievement-item-heading {
+        font-size: 60px;
+    }
+
+    .experience-achievement-group {
+        padding-left: 4px;
+        gap: 2px;
+    }
+
+    .experience-achievement-item-bar {
+        width: 26px;
+        height: 6px;
+    }
+
+    .experience-achievement-item-text {
+        font-size: 22px;
+    }
+
+    .experience-content {
+        padding: 16px;
+        width: 300px;
+    }
+
+    .experience-content-heading {
+        font-size: 50px;
+        width: 275px;
+        margin-bottom: 40px;
+    }
+
+    .experience-content-text {
+        font-size: 18px;
+        margin-bottom: 60px;
+        width: 270px;
+    }
+
+    .experience-content-button {
+        padding: 16px 20px;
+        font-size: 18px;
+    }
+    /* Experience Section Ends */
+
+
+    /* Consultation Section Begins */
+    .consultation {
+        margin-bottom: 100px;
+        padding: 90px 50px;
+        text-align: left;
+        position: relative;
+    }
+
+    .consultation-heading  {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .consultation-text {
+        font-size: 20px;
+        margin-bottom: 0;
+    }
+
+    .consultation-button {
+        padding: 10px 14px;
+        font-size: 18px;
+        position: absolute;
+        top: 119px;
+        left: 750px;
+    }
+    /* Consultation Section Ends */
+
+
+    /* Project Section Begins */
+    .project {
+        margin-bottom: 100px;
+    }
+
+    .project-heading {
+        font-size: 33px;
+        font-weight: bold;
+        padding-left: 54px;
+    }
+
+    .project-container {
+        gap: 140px;
+    }
+
+    .project-container-menu {
+        gap: 20px;
+    }
+
+    .project-container-menu-item-bar {
+        width: 16px;
+        height: 4px;
+    }
+
+    .project-container-menu-item-heading {
+        font-size: 21px;
+    }
+
+    .project-container-card-item {
+       width: 311px;
+    }
+
+    .project-container-card-item-img {
+        width: 311px;
+    }
+
+    .project-container-card-item-heading {
+        font-size: 18px;
+    }
+
+    .project-container-card-item-text {
+        font-size: 16px;
+    }
+
+    .project-container-card-buttons {
+        gap: 30px;
+    }
+
+    .project-container-card-buttons button {
+        padding: 11px 66px;
+        gap: 10px;
+    }
+
+    .project-container-card-buttons .circle {
+        width: 16px;
+        height: 16px;
+    }
+    /* Project Section Ends */
+
+
+    /* Form Section Begins */
+    .form {
+        margin-bottom: 100px;
+    }
+
+    .form-heading {
+        font-size: 33px;
+    }
+
+    .form-text {
+        font-size: 20px;
+        padding: 0px 212px;
+    }
+
+    .form-box {
+        width: 57%;
+    }
+
+    .form-box-details {
+        gap: 32px;
+    }
+
+    .form-box-details-name {
+        padding: 10px 8px;
+        font-size: 15px;
+    }
+
+    .form-box-details-email {
+        padding: 10px 8px;
+        font-size: 15px;
+    }
+
+    .form-box-details-reason {
+        padding: 10px 8px;
+        font-size: 15px;
+    }
+
+    .form-box-details-phone {
+        padding: 10px 8px;
+        font-size: 15px;
+    }
+
+    .form-box-details-text {
+        padding: 10px 8px;
+        font-size: 15px;
+    }
+
+    .form-box-indicator {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .form-submit-btn {
+        padding: 16px 20px;
+        width: 45%;
+        font-size: 16px;
+    }
+    /* Form Section Ends */
+
+
+    /* Footer Section Begins */
+    .footer-container {
+        gap: 120px;
+        padding-bottom: 65px;
+    }
+
+    .footer-container-details p span {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .footer-container-details p {
+        font-size: 20px;
+        margin-bottom: 32px;
+    }
+
+    .footer-container-details-logo img {
+        width: 30px;
+    }
+
+    .footer-container-details-logo  p {
+        margin: 0;
+        font-size: 22px;
+    }
+
+    .footer-container-socials-newsletter {
+        margin-bottom: 30px;
+    }
+
+    .footer-container-socials-newsletter p {
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
+
+    .footer-container-socials-newsletter input {
+        padding: 19px 15px;
+    }
+
+    .footer-container-socials-newsletter input::placeholder {
+        font-size: 18px;
+    }
+
+    .footer-container-socials-newsletter button {
+        padding: 16px 20px;
+        font-size: 18px;
+    }
+
+    .footer-container-socials-icons p {
+        font-size: 20px;
+        margin-bottom: 20px;
+        font-weight: 500;
+
+    }
+
+    .footer-container-socials-icons img {
+        width: 30px;
+        margin-right: 10px;
+    }
+
+    .footer-copyright {
+        padding: 20px 0;
+    }
+
+    .footer-copyright-container p {
+        font-size: 16px;
+    }
+    /* Footer Section Ends */
+}
+
+
+
+/* For 1440px screen size*/
+@media (min-width:1440px) {
+
+    /* Header Begins */
+    .header-container-logo a {
+        gap: 15px;
+    }
+
+    .header-container-logo p {
+        font-weight: 700;
+        font-size: 30px;
+    }
+
+    .header-container-logo img {
+        width: 38px;
+    }
+
+    .header-container-nav-items {
+        gap: 50px;
+    }
+    /* Header Ends */
+
+
+    /* Hero Section Begins */
+    .hero {
+        margin-bottom: 60px;
+    }
+
+    .hero-heading {
+        font-size: 72px;
+        width: 540px;
+        margin-left: 71px;
+    }
+
+    .hero-content {
+        max-width: 400px;
+    }
+
+    .hero-content-heading {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .hero-content-text {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    .hero-content-buttons button {
+        padding: 12px 73px;
+    }
+    /* Hero Section Ends */
+
+
+    /* Reputation Section Begins */
+    .reputation {
+        margin-bottom: 155px;
+    }
+
+    .reputation-heading {
+        font-size: 36px;
+    }
+
+    .reputation-container {
+        margin-top: 50px;
+        gap: 70px;
+    }
+    /* Reputation Section Ends */
+
+
+    /* About Us Section Begins */
+    .about {
+        margin-bottom: 235px;
+    }
+
+    .about img {
+      width: 984px;
+    }
+
+    .about-content {
+        width: 488px;
+        padding: 30px;
+        left: 882px;
+        top: 76px;
+    }
+
+    .about-content-heading {
+        font-size: 37px;
+    }
+
+    .about-content-text {
+        margin-top: 40px;
+        font-size: 22px;
+    }
+
+    .about-content-button {
+        margin-top: 74px;
+        padding: 16px 20px;
+    }
+    /* About Us Section Ends */
+
+
+    /* Services Section Begins */
+    .service {
+        margin-bottom: 120px;
+    }
+
+    .service-heading {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+
+    .service-container {
+        column-gap: 146px;
+        row-gap: 48px;
+    }
+    /* Services Section Ends */
+
+
+    /* Experience Section Begins */
+    .experience {
+        margin-bottom: 0px;
+    }
+
+    .experience-container {
+        gap: 385px;
+    }
+
+    .experience-achievement-item:nth-child(1) {
+        width: 280px;
+        position: relative;
+        top: 84px;
+        left: 250px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(2) {
+        width: 361px;
+        position: relative;
+        left: 0;
+    }
+
+    .experience-achievement-item:nth-child(3) {
+        width: 276px;
+        position: relative;
+        left: 215px;
+        bottom: 40px;
+        z-index: 1;
+    }
+
+    .experience-achievement-item:nth-child(4) {
+        width: 333px;
+        position: relative;
+        left: 20px;
+        bottom: 120px;
+    }
+
+    .experience-achievement-img-handshake {
+        width: 97px;
+        position: absolute;
+        left: 211px;
+        bottom: 94px;
+    }
+
+    .experience-achievement-img-paper {
+        width: 79px;
+        position: absolute;
+        bottom: 125px;
+        right: 325px;
+    }
+
+    .experience-achievement-img-trophy {
+        width: 93px;
+        position: absolute;
+        left: 204px;
+        bottom: 94px;
+    }
+
+    .experience-achievement-img-maze {
+        width: 84px;
+        position: absolute;
+        left: 314px;
+        top: 113px;
+    }
+
+    .experience-achievement-item-heading {
+        font-size: 72px;
+    }
+
+    .experience-achievement-group {
+        padding-left: 6px;
+        gap: 2px;
+    }
+
+    .experience-achievement-item-bar {
+        width: 28px;
+        height: 7px;
+    }
+
+    .experience-achievement-item-text { 
+        font-size: 24px;
+    }
+
+    .experience-content {
+        width: 366px;
+    }
+
+    .experience-content-heading {
+        font-size: 60px;
+        font-weight: bold;
+        width: 275px;
+        margin-bottom: 40px;
+    }
+
+    .experience-content-text {
+        font-size: 20px;
+        width: 295px;
+        margin-bottom: 60px;
+    }
+
+    .experience-content-button {
+        padding: 16px 20px;
+        font-size: 18px;
+    }
+    /* Experience Section Ends */
+
+
+    /* Consultation Section Begins  */
+    .consultation {
+        margin-bottom: 120px;
+        padding: 90px 116px;
+    }
+
+    .consultation-heading {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    .consultation-text {
+        font-size: 24px;
+    }
+
+    .consultation-button {
+        padding: 16px 20px;
+        left: 997px;
+        top: 127px;
+    }
+    /* Consultation Section Ends */
+
+
+    /* Project Section Begins */
+    .project {
+        margin-bottom: 190px;
+    }
+
+    .project-heading {
+        font-size: 36px;
+        padding-left: 79px;
+        margin-bottom: 40px;
+    }
+
+    .project-container {
+        gap: 395px;
+    }
+    
+    .project-container-menu-item-bar {
+        width: 18px;
+    }
+
+    .project-container-menu-item-heading {
+        font-size: 24px;
+    }
+
+    .project-container-card {
+        gap: 32px;
+    }
+
+    .project-container-card-item {
+        width: 384px;
+    }
+
+    .project-container-card-item-img {
+        width: 384px;
+    }
+
+    .project-container-card-item-heading {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .project-container-card-item-text {
+        font-size: 18px;
+    }
+
+    .project-container-card-buttons {
+        gap: 33px;
+    }
+
+    .project-container-card-buttons button {
+        padding: 15px 101.4px;
+    }
+    /* Project Section Ends */
+
+
+     /* Form Section Begins */
+    .form {
+        margin-bottom: 146px;
+    }
+
+    .form-heading {
+        font-size: 36px;
+    }
+
+    .form-text {
+        padding: 0px 468px;
+        margin-bottom: 38px;
+    }
+
+    .form-box {
+        width: 45%;
+    }
+
+    .form-submit-btn {
+        width: 35%;
+    }
+    /* Form Section Ends */
+
+
+    /* Footer Section Begins */
+    .footer-container {
+        gap: 430px;
+        padding-bottom: 80px;
+    }
+
+    .footer-container-details p {
+        margin-bottom: 33px;
+    }
+
+    .footer-container-details-address {
+        margin-right: 13px;
+    }
+
+    .footer-container-details-phone {
+        margin-right: 34px;
+    }
+
+    .footer-container-details-email {
+        margin-right: 42px;
+    }
+
+    .footer-container-details-logo img {
+        width: 38px;
+    }
+
+    .footer-container-details-logo  p {
+        margin: 0;
+        font-size: 30px;
+    }
+
+    .footer-container-socials {
+        width: 438px;
+    }
+
+    .footer-container-socials-newsletter {
+        margin-bottom: 32px;
+    }
+
+    .footer-container-socials-newsletter input {
+        padding: 16px 8px;
+        width: 64%;
+    }
+
+    .footer-container-socials-newsletter button {
+        padding: 14px 20px;
+        width: 33%;
+    }
+
+    .footer-container-socials-icons img {
+        width: 38px;
+        margin-right: 12px;
+    }
+
+    .footer-copyright {
+        padding: 25px 0;
+    }
+    /* Footer Section Ends */
+}
